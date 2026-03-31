@@ -1,0 +1,9 @@
+feat: connect wallet (metamask) on base
+feat: integrate base chain RPC
+feat: build swap UI interface
+feat: display user token balance
+
+fix: wallet connection bug
+fix: incorrect network detection
+
+style: improve UI layout
